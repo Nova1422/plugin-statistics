@@ -21,8 +21,8 @@
 		<td>8511</td>
 		<td>8516</td>
 		<td>8525</td>
-		<td>8533</td>
-		<td>+ 8</td>
+		<td>8541</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>aberrant.kahet.outfitter</td>
@@ -32,8 +32,8 @@
 		<td>7857</td>
 		<td>7866</td>
 		<td>7870</td>
-		<td>7878</td>
-		<td>+ 8</td>
+		<td>7887</td>
+		<td>+ 17</td>
 	</tr>
 	<tr>
 		<td>avgi.outfitter</td>
@@ -43,8 +43,8 @@
 		<td>353</td>
 		<td>356</td>
 		<td>357</td>
-		<td>357</td>
-		<td></td>
+		<td>358</td>
+		<td>+ 1</td>
 	</tr>
 	<tr>
 		<td>bunrodeaoutfitter</td>
@@ -54,8 +54,8 @@
 		<td>7722</td>
 		<td>7729</td>
 		<td>7733</td>
-		<td>7740</td>
-		<td>+ 7</td>
+		<td>7749</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>capture.archons</td>
@@ -65,8 +65,8 @@
 		<td>7494</td>
 		<td>7503</td>
 		<td>7507</td>
-		<td>7514</td>
-		<td>+ 7</td>
+		<td>7523</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>capture.augen</td>
@@ -76,8 +76,8 @@
 		<td>6309</td>
 		<td>6317</td>
 		<td>6321</td>
-		<td>6328</td>
-		<td>+ 7</td>
+		<td>6336</td>
+		<td>+ 15</td>
 	</tr>
 	<tr>
 		<td>capturingpower</td>
@@ -87,8 +87,8 @@
 		<td>7479</td>
 		<td>7485</td>
 		<td>7489</td>
-		<td>7496</td>
-		<td>+ 7</td>
+		<td>7506</td>
+		<td>+ 17</td>
 	</tr>
 	<tr>
 		<td>disable.aberrant.blockade</td>
@@ -98,8 +98,8 @@
 		<td>5308</td>
 		<td>5314</td>
 		<td>5317</td>
-		<td>5324</td>
-		<td>+ 7</td>
+		<td>5332</td>
+		<td>+ 15</td>
 	</tr>
 	<tr>
 		<td>easier.ground.assault</td>
@@ -109,8 +109,8 @@
 		<td>5258</td>
 		<td>5262</td>
 		<td>5265</td>
-		<td>5272</td>
-		<td>+ 7</td>
+		<td>5281</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>jumpdrive.extended</td>
@@ -120,8 +120,8 @@
 		<td>6885</td>
 		<td>6889</td>
 		<td>6896</td>
-		<td>6903</td>
-		<td>+ 7</td>
+		<td>6912</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>map.reveal</td>
@@ -142,8 +142,8 @@
 		<td>5990</td>
 		<td>5994</td>
 		<td>5999</td>
-		<td>6006</td>
-		<td>+ 7</td>
+		<td>6015</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>obtainheron</td>
@@ -153,8 +153,8 @@
 		<td>6439</td>
 		<td>6446</td>
 		<td>6451</td>
-		<td>6458</td>
-		<td>+ 7</td>
+		<td>6467</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>purchase.bactrian</td>
@@ -164,8 +164,8 @@
 		<td>6405</td>
 		<td>6409</td>
 		<td>6414</td>
-		<td>6421</td>
-		<td>+ 7</td>
+		<td>6429</td>
+		<td>+ 15</td>
 	</tr>
 	<tr>
 		<td>purchaseable.androids</td>
@@ -175,8 +175,8 @@
 		<td>5384</td>
 		<td>5388</td>
 		<td>5393</td>
-		<td>5401</td>
-		<td>+ 8</td>
+		<td>5411</td>
+		<td>+ 18</td>
 	</tr>
 	<tr>
 		<td>purchaseable.cloakingdevice</td>
@@ -186,8 +186,8 @@
 		<td>6407</td>
 		<td>6413</td>
 		<td>6417</td>
-		<td>6424</td>
-		<td>+ 7</td>
+		<td>6435</td>
+		<td>+ 18</td>
 	</tr>
 	<tr>
 		<td>quargoutfitter</td>
@@ -197,8 +197,8 @@
 		<td>6508</td>
 		<td>6514</td>
 		<td>6518</td>
-		<td>6526</td>
-		<td>+ 8</td>
+		<td>6536</td>
+		<td>+ 18</td>
 	</tr>
 	<tr>
 		<td>reduce.requiredcrew</td>
@@ -208,8 +208,8 @@
 		<td>5056</td>
 		<td>5061</td>
 		<td>5064</td>
-		<td>5071</td>
-		<td>+ 7</td>
+		<td>5080</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>tributequarg</td>
@@ -219,8 +219,8 @@
 		<td>6160</td>
 		<td>6165</td>
 		<td>6169</td>
-		<td>6176</td>
-		<td>+ 7</td>
+		<td>6184</td>
+		<td>+ 15</td>
 	</tr>
 	<tr>
 		<td>unlimited.dfc</td>
@@ -230,8 +230,8 @@
 		<td>6118</td>
 		<td>6122</td>
 		<td>6125</td>
-		<td>6132</td>
-		<td>+ 7</td>
+		<td>6141</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>unlock.hai.reveal</td>
@@ -241,8 +241,8 @@
 		<td>5530</td>
 		<td>5534</td>
 		<td>5542</td>
-		<td>5550</td>
-		<td>+ 8</td>
+		<td>5558</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>unshrouded</td>
@@ -252,8 +252,8 @@
 		<td>216</td>
 		<td>216</td>
 		<td>216</td>
-		<td>216</td>
-		<td></td>
+		<td>217</td>
+		<td>+ 1</td>
 	</tr>
 	<tr>
 		<td>zoom.extension</td>
@@ -263,8 +263,8 @@
 		<td>5451</td>
 		<td>5454</td>
 		<td>5459</td>
-		<td>5467</td>
-		<td>+ 8</td>
+		<td>5475</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td></td>
@@ -274,8 +274,8 @@
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>129300</td>
-		<td>146</td>
+		<td>129480</td>
+		<td>326</td>
 	</tr>
 </table>
 </sub></sup>
@@ -300,8 +300,8 @@
 		<td>8511</td>
 		<td>8516</td>
 		<td>8525</td>
-		<td>8533</td>
-		<td>+ 8</td>
+		<td>8541</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>aberrant.kahet.outfitter</td>
@@ -311,8 +311,8 @@
 		<td>7857</td>
 		<td>7866</td>
 		<td>7870</td>
-		<td>7878</td>
-		<td>+ 8</td>
+		<td>7887</td>
+		<td>+ 17</td>
 	</tr>
 	<tr>
 		<td>bunrodeaoutfitter</td>
@@ -322,8 +322,8 @@
 		<td>7722</td>
 		<td>7729</td>
 		<td>7733</td>
-		<td>7740</td>
-		<td>+ 7</td>
+		<td>7749</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>capture.archons</td>
@@ -333,8 +333,8 @@
 		<td>7494</td>
 		<td>7503</td>
 		<td>7507</td>
-		<td>7514</td>
-		<td>+ 7</td>
+		<td>7523</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>capturingpower</td>
@@ -344,8 +344,8 @@
 		<td>7479</td>
 		<td>7485</td>
 		<td>7489</td>
-		<td>7496</td>
-		<td>+ 7</td>
+		<td>7506</td>
+		<td>+ 17</td>
 	</tr>
 	<tr>
 		<td>jumpdrive.extended</td>
@@ -355,8 +355,8 @@
 		<td>6885</td>
 		<td>6889</td>
 		<td>6896</td>
-		<td>6903</td>
-		<td>+ 7</td>
+		<td>6912</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>quargoutfitter</td>
@@ -366,8 +366,8 @@
 		<td>6508</td>
 		<td>6514</td>
 		<td>6518</td>
-		<td>6526</td>
-		<td>+ 8</td>
+		<td>6536</td>
+		<td>+ 18</td>
 	</tr>
 	<tr>
 		<td>obtainheron</td>
@@ -377,8 +377,8 @@
 		<td>6439</td>
 		<td>6446</td>
 		<td>6451</td>
-		<td>6458</td>
-		<td>+ 7</td>
+		<td>6467</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>purchaseable.cloakingdevice</td>
@@ -388,8 +388,8 @@
 		<td>6407</td>
 		<td>6413</td>
 		<td>6417</td>
-		<td>6424</td>
-		<td>+ 7</td>
+		<td>6435</td>
+		<td>+ 18</td>
 	</tr>
 	<tr>
 		<td>purchase.bactrian</td>
@@ -399,8 +399,8 @@
 		<td>6405</td>
 		<td>6409</td>
 		<td>6414</td>
-		<td>6421</td>
-		<td>+ 7</td>
+		<td>6429</td>
+		<td>+ 15</td>
 	</tr>
 	<tr>
 		<td>capture.augen</td>
@@ -410,8 +410,8 @@
 		<td>6309</td>
 		<td>6317</td>
 		<td>6321</td>
-		<td>6328</td>
-		<td>+ 7</td>
+		<td>6336</td>
+		<td>+ 15</td>
 	</tr>
 	<tr>
 		<td>tributequarg</td>
@@ -421,8 +421,8 @@
 		<td>6160</td>
 		<td>6165</td>
 		<td>6169</td>
-		<td>6176</td>
-		<td>+ 7</td>
+		<td>6184</td>
+		<td>+ 15</td>
 	</tr>
 	<tr>
 		<td>unlimited.dfc</td>
@@ -432,8 +432,8 @@
 		<td>6118</td>
 		<td>6122</td>
 		<td>6125</td>
-		<td>6132</td>
-		<td>+ 7</td>
+		<td>6141</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>navypirates</td>
@@ -443,8 +443,8 @@
 		<td>5990</td>
 		<td>5994</td>
 		<td>5999</td>
-		<td>6006</td>
-		<td>+ 7</td>
+		<td>6015</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>unlock.hai.reveal</td>
@@ -454,8 +454,8 @@
 		<td>5530</td>
 		<td>5534</td>
 		<td>5542</td>
-		<td>5550</td>
-		<td>+ 8</td>
+		<td>5558</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>zoom.extension</td>
@@ -465,8 +465,8 @@
 		<td>5451</td>
 		<td>5454</td>
 		<td>5459</td>
-		<td>5467</td>
-		<td>+ 8</td>
+		<td>5475</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>purchaseable.androids</td>
@@ -476,8 +476,8 @@
 		<td>5384</td>
 		<td>5388</td>
 		<td>5393</td>
-		<td>5401</td>
-		<td>+ 8</td>
+		<td>5411</td>
+		<td>+ 18</td>
 	</tr>
 	<tr>
 		<td>disable.aberrant.blockade</td>
@@ -487,8 +487,8 @@
 		<td>5308</td>
 		<td>5314</td>
 		<td>5317</td>
-		<td>5324</td>
-		<td>+ 7</td>
+		<td>5332</td>
+		<td>+ 15</td>
 	</tr>
 	<tr>
 		<td>easier.ground.assault</td>
@@ -498,8 +498,8 @@
 		<td>5258</td>
 		<td>5262</td>
 		<td>5265</td>
-		<td>5272</td>
-		<td>+ 7</td>
+		<td>5281</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>reduce.requiredcrew</td>
@@ -509,8 +509,8 @@
 		<td>5056</td>
 		<td>5061</td>
 		<td>5064</td>
-		<td>5071</td>
-		<td>+ 7</td>
+		<td>5080</td>
+		<td>+ 16</td>
 	</tr>
 	<tr>
 		<td>avgi.outfitter</td>
@@ -520,8 +520,8 @@
 		<td>353</td>
 		<td>356</td>
 		<td>357</td>
-		<td>357</td>
-		<td></td>
+		<td>358</td>
+		<td>+ 1</td>
 	</tr>
 	<tr>
 		<td>unshrouded</td>
@@ -531,8 +531,8 @@
 		<td>216</td>
 		<td>216</td>
 		<td>216</td>
-		<td>216</td>
-		<td></td>
+		<td>217</td>
+		<td>+ 1</td>
 	</tr>
 	<tr>
 		<td>map.reveal</td>
@@ -553,8 +553,8 @@
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>129300</td>
-		<td>146</td>
+		<td>129480</td>
+		<td>326</td>
 	</tr>
 </table>
 </sub></sup>
