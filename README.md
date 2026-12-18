@@ -21,8 +21,8 @@
 		<td>8560</td>
 		<td>8564</td>
 		<td>8573</td>
-		<td>8579</td>
-		<td>+ 6</td>
+		<td>8580</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>aberrant.kahet.outfitter</td>
@@ -109,8 +109,8 @@
 		<td>5298</td>
 		<td>5303</td>
 		<td>5312</td>
-		<td>5317</td>
-		<td>+ 5</td>
+		<td>5318</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>jumpdrive.extended</td>
@@ -241,8 +241,8 @@
 		<td>5579</td>
 		<td>5583</td>
 		<td>5593</td>
-		<td>5598</td>
-		<td>+ 5</td>
+		<td>5599</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>unshrouded</td>
@@ -274,8 +274,8 @@
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>130246</td>
-		<td>105</td>
+		<td>130249</td>
+		<td>108</td>
 	</tr>
 </table>
 </sub></sup>
@@ -300,8 +300,8 @@
 		<td>8560</td>
 		<td>8564</td>
 		<td>8573</td>
-		<td>8579</td>
-		<td>+ 6</td>
+		<td>8580</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>aberrant.kahet.outfitter</td>
@@ -454,8 +454,8 @@
 		<td>5579</td>
 		<td>5583</td>
 		<td>5593</td>
-		<td>5598</td>
-		<td>+ 5</td>
+		<td>5599</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>zoom.extension</td>
@@ -498,8 +498,8 @@
 		<td>5298</td>
 		<td>5303</td>
 		<td>5312</td>
-		<td>5317</td>
-		<td>+ 5</td>
+		<td>5318</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>reduce.requiredcrew</td>
@@ -553,8 +553,8 @@
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>130246</td>
-		<td>105</td>
+		<td>130249</td>
+		<td>108</td>
 	</tr>
 </table>
 </sub></sup>
