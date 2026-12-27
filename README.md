@@ -21,8 +21,8 @@
 		<td>8629</td>
 		<td>8642</td>
 		<td>8649</td>
-		<td>8657</td>
-		<td>+ 8</td>
+		<td>8658</td>
+		<td>+ 9</td>
 	</tr>
 	<tr>
 		<td>aberrant.kahet.outfitter</td>
@@ -32,8 +32,8 @@
 		<td>7979</td>
 		<td>7991</td>
 		<td>7998</td>
-		<td>8007</td>
-		<td>+ 9</td>
+		<td>8008</td>
+		<td>+ 10</td>
 	</tr>
 	<tr>
 		<td>avgi.outfitter</td>
@@ -54,8 +54,8 @@
 		<td>7839</td>
 		<td>7850</td>
 		<td>7858</td>
-		<td>7868</td>
-		<td>+ 10</td>
+		<td>7870</td>
+		<td>+ 12</td>
 	</tr>
 	<tr>
 		<td>capture.archons</td>
@@ -65,8 +65,8 @@
 		<td>7612</td>
 		<td>7624</td>
 		<td>7631</td>
-		<td>7637</td>
-		<td>+ 6</td>
+		<td>7638</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>capture.augen</td>
@@ -76,8 +76,8 @@
 		<td>6427</td>
 		<td>6439</td>
 		<td>6446</td>
-		<td>6454</td>
-		<td>+ 8</td>
+		<td>6455</td>
+		<td>+ 9</td>
 	</tr>
 	<tr>
 		<td>capturingpower</td>
@@ -87,8 +87,8 @@
 		<td>7595</td>
 		<td>7607</td>
 		<td>7614</td>
-		<td>7622</td>
-		<td>+ 8</td>
+		<td>7623</td>
+		<td>+ 9</td>
 	</tr>
 	<tr>
 		<td>disable.aberrant.blockade</td>
@@ -98,8 +98,8 @@
 		<td>5416</td>
 		<td>5427</td>
 		<td>5434</td>
-		<td>5440</td>
-		<td>+ 6</td>
+		<td>5441</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>easier.ground.assault</td>
@@ -263,8 +263,8 @@
 		<td>5572</td>
 		<td>5585</td>
 		<td>5592</td>
-		<td>5601</td>
-		<td>+ 9</td>
+		<td>5603</td>
+		<td>+ 11</td>
 	</tr>
 	<tr>
 		<td></td>
@@ -274,8 +274,8 @@
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>131835</td>
-		<td>165</td>
+		<td>131845</td>
+		<td>175</td>
 	</tr>
 </table>
 </sub></sup>
@@ -300,8 +300,8 @@
 		<td>8629</td>
 		<td>8642</td>
 		<td>8649</td>
-		<td>8657</td>
-		<td>+ 8</td>
+		<td>8658</td>
+		<td>+ 9</td>
 	</tr>
 	<tr>
 		<td>aberrant.kahet.outfitter</td>
@@ -311,8 +311,8 @@
 		<td>7979</td>
 		<td>7991</td>
 		<td>7998</td>
-		<td>8007</td>
-		<td>+ 9</td>
+		<td>8008</td>
+		<td>+ 10</td>
 	</tr>
 	<tr>
 		<td>bunrodeaoutfitter</td>
@@ -322,8 +322,8 @@
 		<td>7839</td>
 		<td>7850</td>
 		<td>7858</td>
-		<td>7868</td>
-		<td>+ 10</td>
+		<td>7870</td>
+		<td>+ 12</td>
 	</tr>
 	<tr>
 		<td>capture.archons</td>
@@ -333,8 +333,8 @@
 		<td>7612</td>
 		<td>7624</td>
 		<td>7631</td>
-		<td>7637</td>
-		<td>+ 6</td>
+		<td>7638</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>capturingpower</td>
@@ -344,8 +344,8 @@
 		<td>7595</td>
 		<td>7607</td>
 		<td>7614</td>
-		<td>7622</td>
-		<td>+ 8</td>
+		<td>7623</td>
+		<td>+ 9</td>
 	</tr>
 	<tr>
 		<td>jumpdrive.extended</td>
@@ -410,8 +410,8 @@
 		<td>6427</td>
 		<td>6439</td>
 		<td>6446</td>
-		<td>6454</td>
-		<td>+ 8</td>
+		<td>6455</td>
+		<td>+ 9</td>
 	</tr>
 	<tr>
 		<td>tributequarg</td>
@@ -465,8 +465,8 @@
 		<td>5572</td>
 		<td>5585</td>
 		<td>5592</td>
-		<td>5601</td>
-		<td>+ 9</td>
+		<td>5603</td>
+		<td>+ 11</td>
 	</tr>
 	<tr>
 		<td>purchaseable.androids</td>
@@ -487,8 +487,8 @@
 		<td>5416</td>
 		<td>5427</td>
 		<td>5434</td>
-		<td>5440</td>
-		<td>+ 6</td>
+		<td>5441</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>easier.ground.assault</td>
@@ -553,8 +553,8 @@
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>131835</td>
-		<td>165</td>
+		<td>131845</td>
+		<td>175</td>
 	</tr>
 </table>
 </sub></sup>
