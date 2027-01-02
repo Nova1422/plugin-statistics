@@ -1,72 +1,72 @@
 # DOWNLOADS FOR EACH RELEASE:
-v1.0.1-unlock.hai.reveal | downloads: 249
+v1.0.1-unlock.hai.reveal | downloads: 251
 v1.0.1-avgi.outfitter | downloads: 62
 v1.0.0-unshrouded | downloads: 228
 v1.0.0-map.reveal | downloads: 114
-v1.0.1-navypirates | downloads: 5254
-v1.0.0-easier.ground.assault | downloads: 5432
-v1.0.0-disable.aberrant.blockade | downloads: 5477
+v1.0.1-navypirates | downloads: 5256
+v1.0.0-easier.ground.assault | downloads: 5434
+v1.0.0-disable.aberrant.blockade | downloads: 5479
 v1.0.0-avgi.outfitter | downloads: 311
-v1.0.1-reduce.requiredcrew | downloads: 5130
+v1.0.1-reduce.requiredcrew | downloads: 5132
 v1.0.0-reduce.requiredcrew | downloads: 95
-v1.0.0-capture.augen | downloads: 6496
-v1.0.0-zoom.extension | downloads: 5640
-v1.0.0-purchaseable.androids | downloads: 5558
-v1.1.1-capture.archons | downloads: 6615
+v1.0.0-capture.augen | downloads: 6498
+v1.0.0-zoom.extension | downloads: 5642
+v1.0.0-purchaseable.androids | downloads: 5560
+v1.1.1-capture.archons | downloads: 6617
 v1.1.0-capture.archons | downloads: 126
 v1.0.4-capture.archons | downloads: 130
-v1.0.1-capturingpower | downloads: 6909
+v1.0.1-capturingpower | downloads: 6911
 v1.0.0-unlock.hai.reveal | downloads: 5457
-v1.0.4-obtainheron | downloads: 6352
+v1.0.4-obtainheron | downloads: 6354
 v1.0.0-navypirates | downloads: 916
 v1.0.3-obtainheron | downloads: 251
 v1.0.2-obtainheron | downloads: 26
-v1.0.1-purchase.bactrian | downloads: 6462
-v1.0.0-quargoutfitter | downloads: 6692
-v1.0.2-aberrant.kahet.outfitter | downloads: 8047
+v1.0.1-purchase.bactrian | downloads: 6464
+v1.0.0-quargoutfitter | downloads: 6694
+v1.0.2-aberrant.kahet.outfitter | downloads: 8049
 v1.0.1-aberrant.kahet.outfitter | downloads: 5
 v1.0.3-capture.archons | downloads: 708
-v1.0.2-tributequarg | downloads: 6317
-v1.0.1-jumpdrive.extended | downloads: 6972
-v1.0.0-bunrodeaoutfitter | downloads: 7912
+v1.0.2-tributequarg | downloads: 6319
+v1.0.1-jumpdrive.extended | downloads: 6974
+v1.0.0-bunrodeaoutfitter | downloads: 7914
 v1.0.1-tributequarg | downloads: 9
 v1.0.0-tributequarg | downloads: 3
 v1.0.0-purchase.bactrian | downloads: 112
 v1.0.0-capturingpower | downloads: 755
-v1.0.0-1requiredcrew | downloads: 8695
-v1.0.1-unlimited.dfc | downloads: 5976
+v1.0.0-1requiredcrew | downloads: 8697
+v1.0.1-unlimited.dfc | downloads: 5978
 v1.0.0-unlimited.dfc | downloads: 305
-v1.0.0-purchaseable.cloakingdevice | downloads: 6585
+v1.0.0-purchaseable.cloakingdevice | downloads: 6587
 v1.0.0-jumpdrive.extended | downloads: 109
 v1.0.2-capture.archons | downloads: 95
 v1.0.1-capture.archons | downloads: 5
 
 
 # NUMBER OF RELEASES: 42
-# TOTAL DOWNLOADS: 132592
+# TOTAL DOWNLOADS: 132632
 
 
 # TOTAL DOWNLOAD NUMBER FOR EACH PLUGIN:
-1requiredcrew 8695
-aberrant.kahet.outfitter 8052
+1requiredcrew 8697
+aberrant.kahet.outfitter 8054
 avgi.outfitter 373
-bunrodeaoutfitter 7912
-capture.archons 7679
-capture.augen 6496
-capturingpower 7664
-disable.aberrant.blockade 5477
-easier.ground.assault 5432
-jumpdrive.extended 7081
+bunrodeaoutfitter 7914
+capture.archons 7681
+capture.augen 6498
+capturingpower 7666
+disable.aberrant.blockade 5479
+easier.ground.assault 5434
+jumpdrive.extended 7083
 map.reveal 114
-navypirates 6170
-obtainheron 6629
-purchase.bactrian 6574
-purchaseable.androids 5558
-purchaseable.cloakingdevice 6585
-quargoutfitter 6692
-reduce.requiredcrew 5225
-tributequarg 6329
-unlimited.dfc 6281
-unlock.hai.reveal 5706
+navypirates 6172
+obtainheron 6631
+purchase.bactrian 6576
+purchaseable.androids 5560
+purchaseable.cloakingdevice 6587
+quargoutfitter 6694
+reduce.requiredcrew 5227
+tributequarg 6331
+unlimited.dfc 6283
+unlock.hai.reveal 5708
 unshrouded 228
-zoom.extension 5640
+zoom.extension 5642
